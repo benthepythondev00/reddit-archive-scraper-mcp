@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/reddit-archive-scraper",
   "title": "Reddit Archive Scraper",
-  "description": "Scrape historical Reddit posts and comments by subreddit, author, post ID, keyword, and exact UTC date range without login or Reddit API keys.",
+  "description": "Scrape historical Reddit posts and comments by subreddit, author, post ID, and UTC date range.",
   "repository": {
     "url": "https://github.com/benthepythondev00/reddit-archive-scraper-mcp",
     "source": "github"
