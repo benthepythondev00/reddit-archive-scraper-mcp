@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Reddit Archive Scraper MCP Wrapper Kit",
+      "description": "MIT-licensed zero-dependency Node.js and Python MCP stdio server for Reddit Archive Scraper (Historical Posts and Comments by Date) on Apify.",
+      "codeRepository": "https://github.com/benthepythondev00/reddit-archive-scraper-mcp",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": [
+        "JavaScript",
+        "Python"
+      ],
+      "runtimePlatform": [
+        "Node.js >= 18",
+        "Python >= 3.10"
+      ],
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "author": {
+        "@type": "Person",
+        "name": "benthepythondev00",
+        "url": "https://github.com/benthepythondev00"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Reddit Archive Scraper - Historical Posts and Comments by Date",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Cloud",
+        "url": "https://apify.com/benthepythondev/reddit-archive-scraper",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Apify Free Plan (Pay per Result)",
+            "price": "0.003",
+            "priceCurrency": "USD",
+            "description": "$0.003 per saved post or comment ($3.00 per 1,000 rows), plus $0.005 per non-empty comment thread when includeComments is enabled and $0.00005 per run start on Apify Free plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Bronze Plan (Pay per Result)",
+            "price": "0.0027",
+            "priceCurrency": "USD",
+            "description": "$0.0027 per saved post or comment ($2.70 per 1,000 rows), plus $0.0045 per non-empty comment thread and $0.000045 per run start on Apify Bronze plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Silver Plan (Pay per Result)",
+            "price": "0.00255",
+            "priceCurrency": "USD",
+            "description": "$0.00255 per saved post or comment ($2.55 per 1,000 rows), plus $0.00425 per non-empty comment thread and $0.0000425 per run start on Apify Silver plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Gold Plan (Pay per Result)",
+            "price": "0.0024",
+            "priceCurrency": "USD",
+            "description": "$0.0024 per saved post or comment ($2.40 per 1,000 rows), plus $0.004 per non-empty comment thread and $0.00004 per run start on Apify Gold plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Platinum Plan (Pay per Result)",
+            "price": "0.00225",
+            "priceCurrency": "USD",
+            "description": "$0.00225 per saved post or comment ($2.25 per 1,000 rows), plus $0.00375 per non-empty comment thread and $0.0000375 per run start on Apify Platinum plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Diamond Plan (Pay per Result)",
+            "price": "0.0021",
+            "priceCurrency": "USD",
+            "description": "$0.0021 per saved post or comment ($2.10 per 1,000 rows), plus $0.0035 per non-empty comment thread and $0.000035 per run start on Apify Diamond plan."
+          }
+        ]
+      }
+    }
+  ]
+}

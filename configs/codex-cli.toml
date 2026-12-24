@@ -1,0 +1,6 @@
+[mcp_servers.reddit-archive-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/reddit-archive-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.reddit-archive-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

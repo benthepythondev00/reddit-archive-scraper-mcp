@@ -1,0 +1,21 @@
+# Reddit Archive Scraper MCP Wrapper Kit
+
+> Open-source MIT-licensed Node.js and Python MCP stdio server and hosted MCP configs for Reddit Archive Scraper (Historical Posts and Comments by Date) on Apify.
+
+## Core links
+- [Apify Actor](https://apify.com/benthepythondev/reddit-archive-scraper): Hosted Reddit Archive Scraper Actor (ID Hgq5AXavQB5H6mg2Y)
+- [Hosted Apify MCP](https://mcp.apify.com/?actors=benthepythondev/reddit-archive-scraper): Streamable HTTP MCP endpoint
+- [GitHub Repository](https://github.com/benthepythondev00/reddit-archive-scraper-mcp): MIT Node.js and Python MCP stdio wrapper source
+- [Companion n8n & Make Templates](https://github.com/benthepythondev00/reddit-archive-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints
+
+## MCP tools
+- `search_reddit_archive`: Fetch historical Reddit posts and optional comments by subreddit, author, post ID, keyword, and exact UTC date range
+- `fetch_reddit_threads`: Fetch specific Reddit posts by post ID, t3_ fullname, or URL with threaded comments and reply depth
+- `search_reddit_comments`: Search archived Reddit comment bodies inside subreddits or authors by keyword and UTC date range
+- `summarize_reddit_archive`: Aggregate post count, comment count, unique authors, date span, top flairs, top scored posts, and archive sources
+
+## Key facts
+- No Reddit login, OAuth app, or Reddit API key required; only an Apify API token (`APIFY_TOKEN`)
+- Pay-per-event pricing: $0.003 per saved post or comment on Free ($0.0024 Gold, $0.0021 Diamond), $0.005 per non-empty comment thread on Free ($0.004 Gold), $0.00005 run start on Free
+- Verified live Apify runs: n8Yjx58xdn93tYFfm (2 posts + 2 comments from r/Python via arctic-shift-archive) and uD0e3cYeinFztzxZs (2026-12-24, build 1.0.90)
+- Last verified: 2026-12-24

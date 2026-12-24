@@ -1,0 +1,44 @@
+{
+  "name": "reddit-archive-scraper-mcp",
+  "version": "1.0.0",
+  "description": "MIT-licensed zero-dependency Node.js and Python MCP stdio server for Reddit Archive Scraper (Historical Posts and Comments by Date) on Apify.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "reddit-archive-scraper-mcp": "src/server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "reddit",
+    "reddit-archive",
+    "pushshift-alternative",
+    "arctic-shift",
+    "apify",
+    "claude",
+    "cursor",
+    "ai-agents"
+  ],
+  "homepage": "https://apify.com/benthepythondev/reddit-archive-scraper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/reddit-archive-scraper-mcp.git"
+  },
+  "author": "benthepythondev00",
+  "files": [
+    "src/",
+    "python/",
+    "configs/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ]
+}
